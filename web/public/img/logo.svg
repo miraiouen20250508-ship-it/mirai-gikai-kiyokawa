@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="丹沢の山並みと宮ヶ瀬湖のマーク">
+  <path d="M4 32 L16 14 L24 24 L32 12 L44 32 Z" fill="#0f5e4d"/>
+  <path d="M4 36 Q14 30 24 36 Q34 42 44 36 L44 43 Q34 49 24 43 Q14 37 4 43 Z" fill="#2e86a8"/>
+  <circle cx="38" cy="10" r="4" fill="#d97706"/>
+</svg>
