@@ -1,6 +1,6 @@
 {
   "fiscalYearLabel": "令和8年度",
-  "yearOverview": "令和8年は1月19日の第1回臨時会から始まり、3月・6月・9月・12月の定例会が開かれました。3月定例会では令和8年度当初予算（一般会計28億8,642万7千円、前年度比0.3％増）が可決され、犯罪被害者等支援条例と議員提出の議会基本条例（4月1日施行）が制定されました。\n6月定例会では工事請負契約や教育長・農業委員会委員の人事案件が審議され、陳情1件は不採択となりました。9月定例会では令和7年度決算6件が認定され、特別市の法制化反対を求める意見書が可決、陳情3件は不採択でした。\n12月定例会は12月4日に開会し、12月15日に条例改正・補正予算等の審議が予定されています。2026年12月15日時点では審議結果が未公表のため、予定議案として掲載しています。議員別賛否は議会だよりに公表されているため、確認できた範囲で掲載しています（議長は採決に加わりません）。一般質問は4定例会で延べ24人が行いました。",
+  "yearOverview": "令和8年は1月19日の第1回臨時会から始まり、3月・6月・9月・12月の定例会が開かれました。3月定例会では令和8年度当初予算（一般会計28億8,642万7千円、前年度比0.3％増）が可決され、犯罪被害者等支援条例と議員提出の議会基本条例（4月1日施行）が制定されました。\n6月定例会では工事請負契約や教育長・農業委員会委員の人事案件が審議され、陳情1件は不採択となりました。9月定例会では令和7年度決算6件が認定され、特別市の法制化反対を求める意見書が可決、陳情3件は不採択でした。\n12月定例会は12月4日から15日まで開かれ、条例改正・補正予算等の予定議案11件と陳情1件が公式日程に掲載されました。2026年12月22日時点では審議結果が未公表のため、予定議案として掲載しています。議員別賛否は議会だよりに公表されているため、確認できた範囲で掲載しています（議長は採決に加わりません）。一般質問は4定例会で延べ24人が行いました。",
   "sessions": [
     {
       "id": "2026-01-extra1",
@@ -253,120 +253,132 @@
           "number": "議案第19号",
           "title": "令和8年度清川村国民健康保険事業特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年度の国民健康保険事業特別会計当初予算で、歳入歳出とも3億9,208万3千円でした。議会だより第208号によれば、子ども・子育て支援金制度の創設に伴い、令和8年度から子ども・子育て支援金の賦課および徴収を新たに開始し、18歳以下の子どもの均等割額を免除すること、少子化対策・子育て支援策の一環として軽減措置を引き続き実施することなどが盛り込まれました。\n予算審査の主な質疑では、国民健康保険加入者数の推移、保険料の水準、財政状況と基金の活用などが取り上げられました。3月16日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "総額392,083千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-19",
           "number": "議案第20号",
           "title": "令和8年度清川村介護保険事業特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年度の介護保険事業特別会計当初予算で、歳入歳出とも3億8,972万1千円でした。議会だより第208号によれば、介護給付費の財源は第1号・第2号被保険者の保険料と国・県・村の公費で賄われ、介護予防・生活支援サービスや包括的支援事業、任意事業などの地域支援事業も計上されました。\n3月16日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "総額389,721千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-20",
           "number": "議案第21号",
           "title": "令和8年度清川村後期高齢者医療事業特別会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年度の後期高齢者医療事業特別会計当初予算で、歳入歳出とも1億1,664万3千円でした。議会だより第208号によれば、県内市町村で構成する神奈川県後期高齢者医療広域連合が事業主体となり、村は保険料の徴収などの窓口業務を担当します。保険料率の改定に伴う療養給付費の定率負担金や広域連合への納付金の増額が見込まれました。\n3月16日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "総額116,643千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-21",
           "number": "議案第22号",
           "title": "令和8年度清川村簡易水道事業会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年度の簡易水道事業会計当初予算で、収益的収入は1億5,960万4千円、収益的支出は1億4,108万4千円、資本的収入は0円、資本的支出は4,541万5千円でした。議会だより第208号の企業会計予算表によれば、給水栓数は1,330栓、年間総給水量は583,422立方メートル、日平均給水量は1,683立方メートルで、主要な建設改良事業として建設改良費4,136万円が計上されました。\n予算審査の主な質疑では、有収率の低さと漏水対策が取り上げられました。3月16日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "収益的収入159,604千円・支出141,084千円、資本的収入0千円・支出45,415千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-22",
           "number": "議案第23号",
           "title": "令和8年度清川村公共下水道事業会計予算",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年度の公共下水道事業会計当初予算で、収益的収入は3億8,929万4千円、収益的支出は3億8,604万9千円、資本的収入は2億1,503万3千円、資本的支出は2億7,726万円でした。議会だより第208号の企業会計予算表によれば、処理区域面積は91.3ヘクタール、年間総処理水量は353,046立方メートル、日平均処理水量は967立方メートルで、主要な建設改良事業として建設改良費2億450万3千円が計上されました。資本的収支の不足額6,222万7千円は、消費税資本的収支調整額や損益勘定留保資金などで補填されます。\n予算審査の主な質疑では、下水道使用料の改定と経営状況、一般会計からの繰入れへの依存が取り上げられました。3月16日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "収益的収入389,294千円・支出386,049千円、資本的収入215,033千円・支出277,260千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-23",
           "number": "議案第24号",
           "title": "令和7年度清川村一般会計補正予算（第6号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和7年度一般会計の補正予算（第6号）で、既定の予算総額から1億2,827万7千円を減額し、歳入歳出予算の総額を28億5,527万円とするものでした。議会だより第208号によれば、歳入では地方交付税の追加交付や寄附金の増減、ふれあいセンターの来場者数減少に伴う使用料の減額などが、歳出では各事業の確定などに伴う減額、人件費の減額、基幹系業務システムの標準化移行経費の減額、一部不足する経費の増額などが計上され、繰越明許費の補正と基金による財源調整も行われました。\n3月18日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "128,277千円を減額し補正後2,855,270千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-24",
           "number": "議案第25号",
           "title": "令和7年度清川村国民健康保険事業特別会計補正予算（第3号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和7年度国民健康保険事業特別会計の補正予算（第3号）で、既定の予算総額から2,506万1千円を減額し、歳入歳出予算の総額を3億7,565万円とするものでした。議会だより第208号によれば、歳入では保険給付費等交付金の減額などが、歳出では療養給付費や高額療養費などの保険給付費の所要額の補正が行われました。\n3月18日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "25,061千円を減額し補正後375,650千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-25",
           "number": "議案第26号",
           "title": "令和7年度清川村介護保険事業特別会計補正予算（第3号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和7年度介護保険事業特別会計の補正予算（第3号）で、既定の予算総額から35万2千円を減額し、歳入歳出予算の総額を4億485万9千円とするものでした。議会だより第208号によれば、歳入では国庫支出金の増額、支払基金交付金と地域支援事業交付金の減額などが、歳出では介護予防・生活支援サービス事業費の減額と地域支援事業に係るシステム改修費の増額などが計上されました。\n3月18日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "352千円を減額し補正後404,859千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-26",
           "number": "議案第27号",
           "title": "令和7年度清川村後期高齢者医療事業特別会計補正予算（第2号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和7年度後期高齢者医療事業特別会計の補正予算（第2号）で、既定の予算総額に271万4千円を追加し、歳入歳出予算の総額を1億328万1千円とするものでした。議会だより第208号によれば、後期高齢者医療保険料の増額に伴い、歳入では保険料が、歳出では神奈川県後期高齢者医療広域連合への納付金が増額されました。\n3月18日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "2,714千円を追加し補正後103,281千円。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-27",
           "number": "議案第28号",
           "title": "令和7年度清川村簡易水道事業会計補正予算（第5号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和7年度簡易水道事業会計の補正予算（第5号）で、収益的収入を1,074万7千円減額して1億6,345万3千円に、収益的支出を605万9千円減額して1億5,498万4千円に、資本的支出を724万4千円減額して4,691万1千円に改めるものでした。議会だより第208号によれば、水道使用量の減少に伴う給水収益の減額、配水管布設工事の受託事業の減額、配水管布設工事や路面復旧工事などの執行見込みによる減額が主な内容です。\n3月18日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "収益的収入は10,747千円減の163,453千円、支出は6,059千円減の154,984千円等。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-28",
           "number": "議案第29号",
           "title": "令和7年度清川村公共下水道事業会計補正予算（第4号）",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和7年度公共下水道事業会計の補正予算（第4号）で、収益的収入を634万1千円増額して3億7,312万4千円に、収益的支出を503万6千円増額して3億7,045万円に、資本的収入を299万5千円減額して1億5,533万3千円に、資本的支出を293万5千円減額して2億2,351万8千円に改めるものでした。議会だより第208号によれば、使用料と長期前受金戻入の増額、国庫補助金の減額、固定資産除去費の増額、建設改良費の減額などが主な内容です。\n3月18日の本会議で議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "収益的収入は6,341千円増の373,124千円、支出は5,036千円増の370,450千円等。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         },
         {
           "id": "2026-03-regular1-29",
           "number": "議案第30号",
           "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
           "result": "原案同意",
-          "detailStatus": "pending",
+          "detail": "令和8年3月定例会に提出された人事案件で、固定資産評価審査委員会委員が3月20日をもって任期満了となるため、齊藤満雄氏の委員への選任について議会の同意を求めるものでした。\n3月5日の本会議で議長を除く7議員全員の賛成で同意されました（議会だより第208号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "現委員の任期満了（3月20日）に伴う齊藤満雄氏の選任への同意。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080601_gikaidayori.pdf"
         }
       ],
       "questions": [
@@ -449,7 +461,8 @@
           "number": "報告第1号",
           "title": "繰越明許費の報告について",
           "result": "報告",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された報告案件で、地方自治法施行令第146条第2項の規定により、一般会計の繰越明許費を議会に報告するものでした。公式審議結果には、繰越しの金額、個別の事業名、繰越しの理由は記載されていません。議会だより第209号にもこの報告の説明は掲載されていません。\n6月12日に報告されました。",
+          "detailStatus": "ready",
           "summary": "地方自治法施行令第146条第2項の規定により一般会計の繰越明許費を報告。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
         },
@@ -458,70 +471,77 @@
           "number": "議案第31号",
           "title": "専決処分の承認を求めることについて（清川村村税条例の一部を改正する条例について）",
           "result": "原案承認",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された、専決処分の承認を求める議案です。地方税法等の一部改正に伴い清川村村税条例の一部を改正する必要が生じ、急施を要するため村長が専決処分したことについて、地方自治法第179条第3項の規定により議会への報告と承認を求めるものでした。改正の具体的な内容、専決日、施行日は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で承認されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "地方税法等の一部改正に伴う村税条例改正の専決処分について報告・承認を求めるもの。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-3",
           "number": "議案第32号",
           "title": "工事請負契約の締結について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された契約案件で、村道谷太郎線外道路改良工事の工事請負契約の締結について、議会の議決に付すべき契約及び財産の取得又は処分に関する条例第2条の規定により議会の議決を求めるものでした。契約金額、契約の相手方、工期、工事の詳細は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "村道谷太郎線外道路改良工事の工事請負契約締結。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-4",
           "number": "議案第33号",
           "title": "工事請負契約の締結について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された契約案件で、防災行政無線親局更新工事の工事請負契約の締結について、議会の議決に付すべき契約及び財産の取得又は処分に関する条例第2条の規定により議会の議決を求めるものでした。契約金額、契約の相手方、工期、工事の詳細は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で原案どおり可決されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "防災行政無線親局更新工事の工事請負契約締結。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-5",
           "number": "議案第34号",
           "title": "教育委員会教育長の任命につき同意を求めることについて",
           "result": "原案同意",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された人事案件で、教育委員会教育長が令和8年6月で任期満了となるため、地方教育行政の組織及び運営に関する法律第4条第1項の規定により、南波正志氏の教育長への任命について議会の同意を求めるものでした。新たな任期の開始日・終了日や経歴は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で同意されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "任期満了に伴う南波正志氏の教育長任命への同意。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-6",
           "number": "議案第35号",
           "title": "農業委員会委員の任命につき同意を求めることについて",
           "result": "原案同意",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された人事案件で、農業委員会委員が令和8年7月で任期満了となるため、農業委員会等に関する法律第8条第1項の規定により、永島修氏の農業委員会委員への任命について議会の同意を求めるものでした。任期の具体的な日付や経歴は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で同意されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "令和8年7月の任期満了に伴う永島修氏の農業委員会委員任命への同意。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-7",
           "number": "議案第36号",
           "title": "農業委員会委員の任命につき同意を求めることについて",
           "result": "原案同意",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された人事案件で、農業委員会委員が令和8年7月で任期満了となるため、農業委員会等に関する法律第8条第1項の規定により、守屋力氏の農業委員会委員への任命について議会の同意を求めるものでした。任期の具体的な日付や経歴は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で同意されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "令和8年7月の任期満了に伴う守屋力氏の農業委員会委員任命への同意。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-8",
           "number": "議案第37号",
           "title": "農業委員会委員の任命につき同意を求めることについて",
           "result": "原案同意",
-          "detailStatus": "pending",
+          "detail": "令和8年6月定例会に提出された人事案件で、農業委員会委員が令和8年7月で任期満了となるため、農業委員会等に関する法律第8条第1項の規定により、平田勝彦氏の農業委員会委員への任命について議会の同意を求めるものでした。任期の具体的な日付や経歴は議会だより第209号と公式審議結果のいずれにも記載がありません。\n6月12日の本会議で質疑・討論の内容は議会だよりに記載がなく、議長を除く7議員全員の賛成で同意されました（議会だより第209号）。",
+          "detailStatus": "ready",
           "vote": "賛成7・反対0（議長を除く7人全員賛成。議会だよりの議員別賛否による）",
           "summary": "令和8年7月の任期満了に伴う平田勝彦氏の農業委員会委員任命への同意。",
-          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_6_shingikekka.pdf"
+          "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/R080901_gikaidayori.pdf"
         },
         {
           "id": "2026-06-regular2-9",
@@ -882,114 +902,114 @@
       "id": "2026-12-regular4",
       "name": "令和8年12月定例会",
       "type": "定例会",
-      "status": "ongoing",
-      "overview": "12月4日に開会し、12月4日に一般質問、12月15日に条例改正・令和8年度補正予算等の議案審議と陳情審議が予定されている。予定議案等11件と陳情1件が公式日程に掲載。",
-      "notes": "2026年12月15日時点では会期最終日の本会議当日であり、公式サイトの審議結果一覧の最新は令和8年9月定例会で、12月定例会の審議結果・議案番号・議員別賛否は未公表。そのため結果は「審議予定（結果未公表）」とし推測で補っていない。",
+      "status": "held",
+      "overview": "12月4日から15日まで。12月4日に一般質問、12月15日に条例改正・令和8年度補正予算等の議案審議と陳情審議が予定されていた。予定議案等11件と陳情1件が公式日程に掲載。",
+      "notes": "2026年12月22日時点で、公式サイトの審議結果一覧の最新は令和8年9月定例会で、12月定例会の審議結果・議案番号・議員別賛否は未公表。議会だより最新号は第210号（令和8年12月1日号、9月定例会分）で、12月定例会分の答弁要旨・会議録も未公表。そのため結果は「結果未公表」とし推測で補っていない。",
       "bills": [
         {
           "id": "2026-12-regular4-1",
           "number": "予定議案等（1）",
           "title": "清川村議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-2",
           "number": "予定議案等（2）",
           "title": "清川村長等常勤の特別職の職員の給与に関する条例の一部を改正する条例について",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-3",
           "number": "予定議案等（3）",
           "title": "清川村一般職の職員の給与に関する条例の一部を改正する条例について",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-4",
           "number": "予定議案等（4）",
           "title": "清川村パートタイム会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例について",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-5",
           "number": "予定議案等（5）",
           "title": "清川村村税条例の一部を改正する条例について",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-6",
           "number": "予定議案等（6）",
           "title": "令和8年度清川村一般会計補正予算（第2号）",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-7",
           "number": "予定議案等（7）",
           "title": "令和8年度清川村国民健康保険事業特別会計補正予算（第2号）",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-8",
           "number": "予定議案等（8）",
           "title": "令和8年度清川村介護保険事業特別会計補正予算（第2号）",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-9",
           "number": "予定議案等（9）",
           "title": "令和8年度清川村簡易水道事業会計補正予算（第1号）",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-10",
           "number": "予定議案等（10）",
           "title": "令和8年度清川村公共下水道事業会計補正予算（第2号）",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-11",
           "number": "予定議案等（11）",
           "title": "清川村議会の個人情報の保護に関する条例の一部を改正する条例について",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
-          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月15日時点で公式審議結果として未公表。",
+          "summary": "12月15日の本会議で審議される予定として公式日程PDFに掲載。議案番号・結果は2026年12月22日時点で公式審議結果として未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
         },
         {
           "id": "2026-12-regular4-12",
           "number": "予定陳情（1）",
           "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書",
-          "result": "審議予定（結果未公表）",
+          "result": "結果未公表",
           "detailStatus": "pending",
           "summary": "12月15日に審議される陳情（予定）として公式日程PDFに掲載。陳情番号・結果は未公表。",
           "sourceUrl": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R8_12_teireikai.pdf"
@@ -1059,7 +1079,7 @@
       "name": "令和9年3月定例会",
       "type": "定例会",
       "status": "upcoming",
-      "overview": "清川村議会の定例会は条例により年4回（3月・6月・9月・12月）と定められている。令和9年3月定例会の具体的な日程・議案は2026年12月15日時点で公式サイトに未公表。",
+      "overview": "清川村議会の定例会は条例により年4回（3月・6月・9月・12月）と定められている。令和9年3月定例会の具体的な日程・議案は2026年12月22日時点で公式サイトに未公表。",
       "notes": "未開催のため予定のみで議案は空。日程が公表されたら更新する。",
       "bills": [],
       "questions": [],
@@ -1075,11 +1095,6 @@
       "note": "議席1、総務文教常任委員会"
     },
     {
-      "name": "小林大介",
-      "faction": "無所属",
-      "note": "議席2、総務文教常任委員会"
-    },
-    {
       "name": "落合美和",
       "faction": "無所属",
       "note": "議席3、企画振興常任委員会"
@@ -1092,18 +1107,13 @@
     {
       "name": "川瀬正行",
       "faction": "無所属",
-      "note": "議席5、企画振興常任委員会"
-    },
-    {
-      "name": "笹原和織",
-      "faction": "無所属",
-      "note": "議席6、企画振興常任委員会、監査"
+      "note": "議席6、企画振興常任委員会"
     },
     {
       "name": "細野洋一",
       "role": "副議長",
       "faction": "無所属",
-      "note": "議席7、両常任委員会所属"
+      "note": "議席7、両常任委員会所属、監査"
     },
     {
       "name": "細野賢一",
@@ -1112,7 +1122,7 @@
       "note": "議席8、両常任委員会所属"
     }
   ],
-  "memberNote": "定数8人・現員8人・欠員なし。議長 細野賢一、副議長 細野洋一。任期は令和7年5月1日から令和11年4月30日まで。党派は公式議会議員名簿の「党派」欄によるもので、会派名の掲載はありません。",
+  "memberNote": "定数8人・現員6人・欠員2人（議席2・5）。議長 細野賢一、副議長 細野洋一。任期は令和7年5月1日から令和11年4月30日まで。公式議会議員名簿（2026年12月15日更新）によるもので、欠員の理由は名簿に記載がありません。党派は公式議会議員名簿の「党派」欄によるもので、会派名の掲載はありません。",
   "sources": [
     {
       "label": "清川村議会 公式サイト",
